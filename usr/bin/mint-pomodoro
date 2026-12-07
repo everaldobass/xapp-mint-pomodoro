@@ -1,0 +1,29 @@
+cd ~/Documentos/workspace/Sandbox/xpp-mint-pomodoro
+
+# Devolve a posse dos arquivos do projeto para o seu usuário
+sudo chown -R everaldo:everaldo . ..
+
+# Limpa artefatos antigos de build para começar limpo
+rm -rf debian/.debhelper debian/mint-pomodoro debian/mint-pomodoro-build-deps debian/files usr/lib/mint-pomodoro/__pycache__
+
+# Grava o lançador Python limpo em usr/bin/mint-pomodoro
+cat << 'EOF' > usr/bin/mint-pomodoro
+#!/usr/bin/python3
+import os
+import runpy
+import sys
+
+APP_DIR = "/usr/lib/mint-pomodoro"
+SCRIPT_PATH = os.path.join(APP_DIR, "mint-pomodoro.py")
+
+if APP_DIR not in sys.path:
+    sys.path.insert(0, APP_DIR)
+
+if os.path.exists(SCRIPT_PATH):
+    runpy.run_path(SCRIPT_PATH, run_name="__main__")
+else:
+    raise FileNotFoundError(f"Não foi possível encontrar {SCRIPT_PATH}")
+EOF
+
+chmod +x usr/bin/mint-pomodoro usr/lib/mint-pomodoro/mint-pomodoro.py debian/rules
+head -n 12 usr/bin/mint-pomodoro

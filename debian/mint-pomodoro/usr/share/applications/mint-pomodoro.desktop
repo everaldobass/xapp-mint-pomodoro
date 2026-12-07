@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Mint Pomodoro
+Comment=Temporizador de foco Pomodoro nativo para Linux Mint
+Exec=mint-pomodoro
+Icon=mint-pomodoro
+Terminal=false
+Type=Application
+Categories=Utility;GTK;
+StartupNotify=true

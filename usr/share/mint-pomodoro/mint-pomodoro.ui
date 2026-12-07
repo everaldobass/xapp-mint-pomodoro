@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk+" version="3.24"/>
+  <object class="GtkMenu" id="app_menu">
+    <property name="visible">True</property>
+    <child>
+      <object class="GtkMenuItem" id="about_menu_item">
+        <property name="visible">True</property>
+        <property name="label">Sobre</property>
+      </object>
+    </child>
+  </object>
+  <object class="XAppGtkWindow" id="main_window">
+    <property name="icon-name">mint-pomodoro</property>
+    <property name="default-width">620</property>
+    <property name="default-height">420</property>
+    <property name="resizable">False</property>
+    <property name="window-position">center</property>
+    <child type="titlebar">
+      <object class="GtkHeaderBar" id="header_bar">
+        <property name="visible">True</property>
+        <property name="title">Mint Pomodoro</property>
+        <property name="show-close-button">True</property>
+        <child>
+          <object class="GtkMenuButton" id="menu_button">
+            <property name="visible">True</property>
+            <property name="popup">app_menu</property>
+            <child>
+              <object class="GtkImage" id="menu_icon">
+                <property name="visible">True</property>
+                <property name="icon-name">open-menu-symbolic</property>
+                <property name="icon-size">1</property>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="pack-type">start</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="GtkBox" id="main_box">
+        <property name="visible">True</property>
+        <property name="orientation">vertical</property>
+        <property name="spacing">16</property>
+        <property name="margin">24</property>
+
+        <child>
+          <object class="GtkBox" id="status_row">
+            <property name="visible">True</property>
+            <property name="orientation">horizontal</property>
+            <property name="spacing">12</property>
+            <child>
+              <object class="GtkLabel" id="status_label">
+                <property name="visible">True</property>
+                <property name="halign">start</property>
+                <property name="valign">center</property>
+                <property name="label">Sessão de Foco</property>
+                <attributes>
+                  <attribute name="weight" value="bold"/>
+                  <attribute name="scale" value="1.2"/>
+                </attributes>
+              </object>
+            </child>
+            <child>
+              <object class="GtkLabel" id="datetime_label">
+                <property name="visible">True</property>
+                <property name="hexpand">True</property>
+                <property name="halign">end</property>
+                <property name="valign">center</property>
+                <property name="label"></property>
+                <attributes>
+                  <attribute name="scale" value="0.99"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+        </child>
+
+        <child>
+          <object class="GtkLabel" id="timer_label">
+            <property name="visible">True</property>
+            <property name="vexpand">True</property>
+            <property name="label">25:00</property>
+            <attributes>
+              <attribute name="scale" value="10.10"/>
+              <attribute name="weight" value="heavy"/>
+            </attributes>
+          </object>
+        </child>
+        <child>
+          <object class="GtkBox" id="button_box">
+            <property name="visible">True</property>
+            <property name="halign">center</property>
+            <property name="spacing">14</property>
+            <child>
+              <object class="GtkButton" id="start_button">
+                <property name="visible">True</property>
+                <property name="width-request">140</property>
+                <property name="height-request">40</property>
+                <property name="label">Iniciar</property>
+                <style>
+                  <class name="suggested-action"/>
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="pause_button">
+                <property name="visible">True</property>
+                <property name="width-request">140</property>
+                <property name="height-request">40</property>
+                <property name="label">Pausar</property>
+                <property name="sensitive">False</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="reset_button">
+                <property name="visible">True</property>
+                <property name="width-request">140</property>
+                <property name="height-request">40</property>
+                <property name="label">Reiniciar</property>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>

@@ -1,0 +1,8 @@
+16a21eb449d6ad7cf6e3fcd30363676e  usr/bin/mint-pomodoro
+7d884ee6c48bd32858a24efe414052b2  usr/lib/mint-pomodoro/mint-pomodoro.py
+3069d5e754e7ad2b1f02ac1d2fb30768  usr/lib/mint-pomodoro/timer_engine.py
+ca18a675f2670a6f45b732999b383781  usr/share/applications/mint-pomodoro.desktop
+8579c29a5581e56ad47bef1caa7329a5  usr/share/doc/mint-pomodoro/changelog.gz
+6047e87ae9ccf2ebf051adbbeb0b385f  usr/share/doc/mint-pomodoro/copyright
+321e9722c64f48e9affc4a23d7bcc65e  usr/share/icons/hicolor/scalable/apps/mint-pomodoro.svg
+d3cf31cee394c63d60f8999900c1ea7f  usr/share/mint-pomodoro/mint-pomodoro.ui

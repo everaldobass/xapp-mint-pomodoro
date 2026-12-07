@@ -1,0 +1,5 @@
+mint-pomodoro (1.0.0) wilma; urgency=medium
+
+  * Versão inicial com menu hambúrguer, tela Sobre, relógio e ícone SVG.
+
+ -- Everaldo do Nascimento <everaldo@exemplo.com>  Mon, 07 Dec 2026 17:56:00 -0300

@@ -1,0 +1,10 @@
+Package: mint-pomodoro
+Version: 1.0.0
+Architecture: all
+Maintainer: Everaldo do Nascimento <everaldo@exemplo.com>
+Installed-Size: 35
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-xapp-1.0, gir1.2-notify-0.7
+Section: utils
+Priority: optional
+Description: Temporizador Pomodoro nativo para Linux Mint
+ Aplicativo desktop leve desenvolvido com Python 3, GTK 3 e XApp.
